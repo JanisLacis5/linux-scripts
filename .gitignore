@@ -1,0 +1,19 @@
+build/
+compile_commands.json
+**/.cache/clangd/
+
+*.o
+*.a
+*.so
+*.so.*
+a.out
+/repros/repro
+
+# Kernel module build outputs
+*.ko
+*.mod
+*.mod.c
+.*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
